@@ -1,0 +1,17 @@
+# Sensitive files (never upload)
+config.php
+db.php
+functions.php
+
+# Database dumps
+*.sql
+
+# Uploaded images
+uploads/
+car_images/
+
+# OS / IDE files
+.env
+.DS_Store
+node_modules/
+vendor/
